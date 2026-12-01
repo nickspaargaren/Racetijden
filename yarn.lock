@@ -77,12 +77,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@elysia/openapi@npm:^1.4.15":
-  version: 1.4.15
-  resolution: "@elysia/openapi@npm:1.4.15"
+"@elysia/openapi@npm:^1.4.17":
+  version: 1.4.17
+  resolution: "@elysia/openapi@npm:1.4.17"
   peerDependencies:
+    "@sinclair/typebox": ">= 0.34.0 < 1"
     elysia: ">= 1.4.0"
-  checksum: 10c0/25ee20ffedbf685356089321a47eaaef864c90404a6239403f527796df58381389560bfff5d873643e3fe11c7d21888f57e5f75bdbfbcedcf2d2fe2bc3f8711c
+    typescript: ">= 5.0.0"
+  checksum: 10c0/3e3c569e87f0fc35ba0278f0b6833d64282a37dc22d2410d5ec1fad7d54270a617d7e53e835014aef2be04f5eb4e20ad204f401c322a123e6ad4c7a0b9b72ceb
   languageName: node
   linkType: hard
 
@@ -1930,7 +1932,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "f1-frontend-web@workspace:."
   dependencies:
-    "@elysia/openapi": "npm:^1.4.15"
+    "@elysia/openapi": "npm:^1.4.17"
     "@elysiajs/eden": "npm:^1.4.9"
     "@eslint/js": "npm:^10.0.1"
     "@prisma/client": "npm:^6.19.3"
